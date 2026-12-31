@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="WorldBuilder.Application/WorldBuilder.Application.csproj" />
+  <Project Path="WorldBuilder.Domain/WorldBuilder.Domain.csproj" />
+  <Project Path="WorldBuilder.Infrastructure/WorldBuilder.Infrastructure.csproj" />
+  <Project Path="WorldBuilder.Tests/WorldBuilder.Tests.csproj" />
+  <Project Path="WorldBuilder.Web/WorldBuilder.Web.csproj" />
+</Solution>

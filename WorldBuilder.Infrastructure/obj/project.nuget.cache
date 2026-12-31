@@ -1,0 +1,68 @@
+{
+  "version": 2,
+  "dgSpecHash": "65oM3WzUVPI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Adeye\\Developer\\WorldBuilder\\WorldBuilder.Infrastructure\\WorldBuilder.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Adeye\\.nuget\\packages\\closedxml\\0.105.1\\closedxml.0.105.1.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\closedxml.parser\\2.0.0\\closedxml.parser.2.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\documentformat.openxml\\3.5.1\\documentformat.openxml.3.5.1.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\documentformat.openxml.framework\\3.5.1\\documentformat.openxml.framework.3.5.1.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\excelnumberformat\\1.1.0\\excelnumberformat.1.1.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\microsoft.extensions.configuration\\11.0.0\\microsoft.extensions.configuration.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\11.0.0\\microsoft.extensions.configuration.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\microsoft.extensions.configuration.binder\\11.0.0\\microsoft.extensions.configuration.binder.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\11.0.0\\microsoft.extensions.dependencyinjection.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.0\\microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\microsoft.extensions.dependencymodel\\11.0.0\\microsoft.extensions.dependencymodel.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\microsoft.extensions.diagnostics.abstractions\\11.0.0\\microsoft.extensions.diagnostics.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\microsoft.extensions.fileproviders.abstractions\\11.0.0\\microsoft.extensions.fileproviders.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\microsoft.extensions.hosting.abstractions\\11.0.0\\microsoft.extensions.hosting.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\microsoft.extensions.logging\\11.0.0\\microsoft.extensions.logging.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\11.0.0\\microsoft.extensions.logging.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\microsoft.extensions.options\\11.0.0\\microsoft.extensions.options.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\microsoft.extensions.primitives\\11.0.0\\microsoft.extensions.primitives.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\rbush.signed\\4.0.0\\rbush.signed.4.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\serilog\\4.4.2\\serilog.4.4.2.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\serilog.aspnetcore\\11.0.1\\serilog.aspnetcore.11.0.1.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\serilog.extensions.hosting\\11.0.1\\serilog.extensions.hosting.11.0.1.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\serilog.extensions.logging\\11.0.1\\serilog.extensions.logging.11.0.1.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\serilog.formatting.compact\\3.1.0\\serilog.formatting.compact.3.1.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\serilog.settings.configuration\\11.0.1\\serilog.settings.configuration.11.0.1.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\serilog.sinks.console\\6.1.2\\serilog.sinks.console.6.1.2.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\serilog.sinks.debug\\3.0.1\\serilog.sinks.debug.3.0.1.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\serilog.sinks.file\\7.0.0\\serilog.sinks.file.7.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\sixlabors.fonts\\1.0.0\\sixlabors.fonts.1.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\system.diagnostics.diagnosticsource\\11.0.0\\system.diagnostics.diagnosticsource.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\system.io.packaging\\10.0.2\\system.io.packaging.10.0.2.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\system.io.pipelines\\11.0.0\\system.io.pipelines.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\system.text.encodings.web\\11.0.0\\system.text.encodings.web.11.0.0.nupkg.sha512",
+    "C:\\Users\\Adeye\\.nuget\\packages\\system.text.json\\11.0.0\\system.text.json.11.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'System.Text.Json' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+      "projectPath": "C:\\Users\\Adeye\\Developer\\WorldBuilder\\WorldBuilder.Infrastructure\\WorldBuilder.Infrastructure.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Adeye\\Developer\\WorldBuilder\\WorldBuilder.Infrastructure\\WorldBuilder.Infrastructure.csproj",
+      "libraryId": "System.Text.Json",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'System.Text.Json' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89",
+      "projectPath": "C:\\Users\\Adeye\\Developer\\WorldBuilder\\WorldBuilder.Infrastructure\\WorldBuilder.Infrastructure.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Adeye\\Developer\\WorldBuilder\\WorldBuilder.Infrastructure\\WorldBuilder.Infrastructure.csproj",
+      "libraryId": "System.Text.Json",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
