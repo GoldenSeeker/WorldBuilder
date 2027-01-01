@@ -1,0 +1,18 @@
+@model IEnumerable<WorldBuilder.Domain.Entities.Project>
+@{ ViewData["Title"] = "Projects"; }
+<h2>Projects</h2>
+<p><a asp-action="Create" class="btn btn-primary">+ New Project</a></p>
+<table class="table">
+    <thead><tr><th>Name</th><th>Description</th><th>Updated</th><th></th></tr></thead>
+    <tbody>
+    @foreach (var p in Model)
+    {
+        <tr>
+            <td>@p.Name</td>
+            <td>@p.Description</td>
+            <td>@p.UpdatedAt.ToString("yyyy-MM-dd")</td>
+            <td><a asp-action="Details" asp-route-id="@p.Id">Open</a></td>
+        </tr>
+    }
+    </tbody>
+</table>

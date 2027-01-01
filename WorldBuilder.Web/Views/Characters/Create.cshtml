@@ -1,0 +1,21 @@
+@{
+    ViewData["Title"] = "New Character";
+    var pid = (Guid)ViewData["ProjectId"]!;
+}
+<h2>New Character</h2>
+<form method="post" asp-action="Create">
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="projectId" value="@pid" />
+    <div><label>Name</label><input name="name" required /></div>
+    <div><label>Type</label>
+        <select name="characterType">
+            <option value="Main">Main</option>
+            <option value="Lead">Lead</option>
+            <option value="Side">Side</option>
+            <option value="Villain">Villain</option>
+            <option value="Extra">Extra</option>
+        </select>
+    </div>
+    <div><label>Summary</label><textarea name="summary" rows="3"></textarea></div>
+    <button type="submit">Create</button>
+</form>

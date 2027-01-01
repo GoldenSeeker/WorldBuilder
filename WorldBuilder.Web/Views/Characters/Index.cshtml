@@ -1,0 +1,38 @@
+@model IEnumerable<WorldBuilder.Domain.Entities.Character>
+@{
+    ViewData["Title"] = "Characters";
+    var pid = (Guid)ViewData["ProjectId"]!;
+    var pname = (string)ViewData["ProjectName"]!;
+}
+<h2>Characters — @pname</h2>
+<p>
+    <a asp-action="Create" asp-route-projectId="@pid" class="btn btn-primary">+ New Character</a>
+    <form method="get" style="display:inline-block; margin-left:10px;">
+        <input type="hidden" name="projectId" value="@pid" />
+        <input name="search" placeholder="Search by name or summary" />
+        <button type="submit">Search</button>
+    </form>
+</p>
+<table class="table">
+    <thead><tr><th>Name</th><th>Type</th><th>Summary</th><th></th></tr></thead>
+    <tbody>
+    @foreach (var c in Model)
+    {
+        <tr>
+            <td>@c.Name</td>
+            <td>@c.CharacterType</td>
+            <td>@c.Summary</td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@c.Id">Edit</a> |
+                <form method="post" asp-action="Delete" asp-route-id="@c.Id" style="display:inline"
+                      onsubmit="return confirm('Delete this character?');">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="projectId" value="@pid" />
+                    <button type="submit" class="link-button">Delete</button>
+                </form>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>
+<p><a asp-controller="Projects" asp-action="Details" asp-route-id="@pid">← Back to project</a></p>

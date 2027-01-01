@@ -1,0 +1,6 @@
+2027-01-01 22:48:57.878 +00:00 [INF] Now listening on: http://localhost:5103
+2027-01-01 22:48:57.942 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2027-01-01 22:48:57.946 +00:00 [INF] Hosting environment: Development
+2027-01-01 22:48:57.947 +00:00 [INF] Content root path: C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Web
+2027-01-01 22:49:34.168 +00:00 [WRN] Failed to determine the https port for redirect.
+2027-01-01 22:50:53.780 +00:00 [INF] Application is shutting down...

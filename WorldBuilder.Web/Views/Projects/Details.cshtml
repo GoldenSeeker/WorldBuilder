@@ -1,0 +1,7 @@
+@model WorldBuilder.Domain.Entities.Project
+@{ ViewData["Title"] = Model.Name; }
+<h2>@Model.Name</h2>
+<p>@Model.Description</p>
+<p><small>Created @Model.CreatedAt.ToString("u")</small></p>
+<p><a asp-action="Index">← Back to projects</a></p>
+<p><a asp-controller="Characters" asp-action="Index" asp-route-projectId="@Model.Id">Characters →</a></p>

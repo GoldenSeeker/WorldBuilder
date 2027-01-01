@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WorldBuilder.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43e14f02606acb51d5d872f1a3481f220cff65cc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2d4b8f376278d2009c7237db543cbe7e5785c2ef")]
 [assembly: System.Reflection.AssemblyProductAttribute("WorldBuilder.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WorldBuilder.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

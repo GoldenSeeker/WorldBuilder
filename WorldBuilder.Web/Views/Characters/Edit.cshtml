@@ -1,0 +1,18 @@
+@model WorldBuilder.Domain.Entities.Character
+@{ ViewData["Title"] = "Edit " + Model.Name; }
+<h2>Edit @Model.Name</h2>
+<form method="post" asp-action="Edit" asp-route-id="@Model.Id">
+    @Html.AntiForgeryToken()
+    <div><label>Name</label><input name="name" value="@Model.Name" required /></div>
+    <div><label>Type</label>
+        <select name="characterType">
+            @foreach (var t in Enum.GetValues<WorldBuilder.Domain.Entities.CharacterType>())
+            {
+                <option value="@t" selected="@(t == Model.CharacterType)">@t</option>
+            }
+        </select>
+    </div>
+    <div><label>Summary</label><textarea name="summary" rows="2">@Model.Summary</textarea></div>
+    <div><label>Description</label><textarea name="description" rows="6">@Model.Description</textarea></div>
+    <button type="submit">Save</button>
+</form>

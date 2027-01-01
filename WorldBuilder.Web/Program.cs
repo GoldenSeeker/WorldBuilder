@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Serilog;
 using WorldBuilder.Infrastructure.Persistence;
@@ -34,6 +34,8 @@ builder.Services.ConfigureApplicationCookie(opt =>
 });
 
 builder.Services.AddControllersWithViews();
+
+builder.Services.AddScoped<WorldBuilder.Infrastructure.Characters.CharacterService>();
 
 var app = builder.Build();
 
