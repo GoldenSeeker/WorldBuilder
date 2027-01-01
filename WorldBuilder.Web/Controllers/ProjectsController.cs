@@ -63,3 +63,4 @@ public class ProjectsController : Controller
         if (project == null) return NotFound();
         return View(project);
     }
+}

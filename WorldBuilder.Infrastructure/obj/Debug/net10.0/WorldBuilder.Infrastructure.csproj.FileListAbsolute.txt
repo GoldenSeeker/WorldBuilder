@@ -1,4 +1,5 @@
 C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Infrastructure\bin\Debug\net10.0\WorldBuilder.Infrastructure.deps.json
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Infrastructure\bin\Debug\net10.0\WorldBuilder.Infrastructure.runtimeconfig.json
 C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Infrastructure\bin\Debug\net10.0\WorldBuilder.Infrastructure.dll
 C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Infrastructure\bin\Debug\net10.0\WorldBuilder.Infrastructure.pdb
 C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Infrastructure\bin\Debug\net10.0\WorldBuilder.Application.dll
@@ -15,4 +16,5 @@ C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Infrastructure\obj\Debug\net1
 C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Infrastructure\obj\Debug\net10.0\WorldBuilder.Infrastructure.dll
 C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Infrastructure\obj\Debug\net10.0\refint\WorldBuilder.Infrastructure.dll
 C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Infrastructure\obj\Debug\net10.0\WorldBuilder.Infrastructure.pdb
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Infrastructure\obj\Debug\net10.0\WorldBuilder.Infrastructure.genruntimeconfig.cache
 C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Infrastructure\obj\Debug\net10.0\ref\WorldBuilder.Infrastructure.dll
