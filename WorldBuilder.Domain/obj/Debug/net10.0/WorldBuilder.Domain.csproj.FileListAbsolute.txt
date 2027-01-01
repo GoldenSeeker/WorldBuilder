@@ -1,0 +1,12 @@
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Domain\bin\Debug\net10.0\WorldBuilder.Domain.deps.json
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Domain\bin\Debug\net10.0\WorldBuilder.Domain.dll
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Domain\bin\Debug\net10.0\WorldBuilder.Domain.pdb
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Domain\obj\Debug\net10.0\WorldBuilder.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Domain\obj\Debug\net10.0\WorldBuilder.Domain.AssemblyInfoInputs.cache
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Domain\obj\Debug\net10.0\WorldBuilder.Domain.AssemblyInfo.cs
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Domain\obj\Debug\net10.0\WorldBuilder.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Domain\obj\Debug\net10.0\WorldBuilder.Domain.sourcelink.json
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Domain\obj\Debug\net10.0\WorldBuilder.Domain.dll
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Domain\obj\Debug\net10.0\refint\WorldBuilder.Domain.dll
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Domain\obj\Debug\net10.0\WorldBuilder.Domain.pdb
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Domain\obj\Debug\net10.0\ref\WorldBuilder.Domain.dll

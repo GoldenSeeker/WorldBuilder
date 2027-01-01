@@ -552,7 +552,7 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "System.IO.Pipelines/11.0.0": {
+      "System.IO.Pipelines/11.0.1": {
         "type": "package",
         "compile": {
           "lib/net10.0/System.IO.Pipelines.dll": {
@@ -568,7 +568,29 @@
           "buildTransitive/net10.0/_._": {}
         }
       },
-      "System.Text.Encodings.Web/11.0.0": {
+      "System.Security.Cryptography.Pkcs/9.0.21": {
+        "type": "package",
+        "compile": {
+          "lib/net9.0/System.Security.Cryptography.Pkcs.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net9.0/System.Security.Cryptography.Pkcs.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/_._": {}
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net9.0/System.Security.Cryptography.Pkcs.dll": {
+            "assetType": "runtime",
+            "rid": "win"
+          }
+        }
+      },
+      "System.Text.Encodings.Web/11.0.1": {
         "type": "package",
         "compile": {
           "lib/net10.0/System.Text.Encodings.Web.dll": {
@@ -590,11 +612,11 @@
           }
         }
       },
-      "System.Text.Json/11.0.0": {
+      "System.Text.Json/11.0.1": {
         "type": "package",
         "dependencies": {
-          "System.IO.Pipelines": "11.0.0",
-          "System.Text.Encodings.Web": "11.0.0"
+          "System.IO.Pipelines": "11.0.1",
+          "System.Text.Encodings.Web": "11.0.1"
         },
         "compile": {
           "lib/net10.0/System.Text.Json.dll": {
@@ -1484,10 +1506,10 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "System.IO.Pipelines/11.0.0": {
-      "sha512": "F3biHUDT5JWIKhEcZrRjKuYy7XGZOe3GOU2N6rSOQeZBx+Ko/PY7K+VaC3BwD+ofQ9k0MXIhEB7uqJSRkZAkQQ==",
+    "System.IO.Pipelines/11.0.1": {
+      "sha512": "feMBVdqRSSusRELiA8eS5GTUUbo3nacQMsqlLteqQ1BLkHoW960jgcW8fSwYr483UWn2QL6cZfpp7FFqmvu1tw==",
       "type": "package",
-      "path": "system.io.pipelines/11.0.0",
+      "path": "system.io.pipelines/11.0.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1506,15 +1528,48 @@
         "lib/net462/System.IO.Pipelines.xml",
         "lib/netstandard2.0/System.IO.Pipelines.dll",
         "lib/netstandard2.0/System.IO.Pipelines.xml",
-        "system.io.pipelines.11.0.0.nupkg.sha512",
+        "system.io.pipelines.11.0.1.nupkg.sha512",
         "system.io.pipelines.nuspec",
         "useSharedDesignerContext.txt"
       ]
     },
-    "System.Text.Encodings.Web/11.0.0": {
-      "sha512": "yNdu/KHBHq1rCu0d6TwKWNL1SvomZB4c/S0l4XKF1PX0gOIlPfnGVeBg7sQ3dmgy5e3UA+JGidak3abyBdlYAQ==",
+    "System.Security.Cryptography.Pkcs/9.0.21": {
+      "sha512": "KD+oHoYIxwNCajjVe58WVwq9cRpum+Pg3tRveDRtkcaw6w3oc7sNBoMRtb5P5OehI3bgv1ucMpgjf8lpj5J96A==",
       "type": "package",
-      "path": "system.text.encodings.web/11.0.0",
+      "path": "system.security.cryptography.pkcs/9.0.21",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "LICENSE.TXT",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/System.Security.Cryptography.Pkcs.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net8.0/_._",
+        "buildTransitive/netcoreapp2.0/System.Security.Cryptography.Pkcs.targets",
+        "lib/net462/System.Security.Cryptography.Pkcs.dll",
+        "lib/net462/System.Security.Cryptography.Pkcs.xml",
+        "lib/net8.0/System.Security.Cryptography.Pkcs.dll",
+        "lib/net8.0/System.Security.Cryptography.Pkcs.xml",
+        "lib/net9.0/System.Security.Cryptography.Pkcs.dll",
+        "lib/net9.0/System.Security.Cryptography.Pkcs.xml",
+        "lib/netstandard2.0/System.Security.Cryptography.Pkcs.dll",
+        "lib/netstandard2.0/System.Security.Cryptography.Pkcs.xml",
+        "lib/netstandard2.1/System.Security.Cryptography.Pkcs.dll",
+        "lib/netstandard2.1/System.Security.Cryptography.Pkcs.xml",
+        "runtimes/win/lib/net8.0/System.Security.Cryptography.Pkcs.dll",
+        "runtimes/win/lib/net8.0/System.Security.Cryptography.Pkcs.xml",
+        "runtimes/win/lib/net9.0/System.Security.Cryptography.Pkcs.dll",
+        "runtimes/win/lib/net9.0/System.Security.Cryptography.Pkcs.xml",
+        "system.security.cryptography.pkcs.9.0.21.nupkg.sha512",
+        "system.security.cryptography.pkcs.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "System.Text.Encodings.Web/11.0.1": {
+      "sha512": "v392Ljqdp5GlxJocaEJ+h0md6vf/7aBhSAYki0rMXw4KzZDkhFT6QdVy8njfdrl8T5Xy48GDa0QB0UTgYYzG8g==",
+      "type": "package",
+      "path": "system.text.encodings.web/11.0.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1539,15 +1594,15 @@
         "runtimes/browser/lib/net11.0/System.Text.Encodings.Web.xml",
         "runtimes/wasi/lib/net11.0/System.Text.Encodings.Web.dll",
         "runtimes/wasi/lib/net11.0/System.Text.Encodings.Web.xml",
-        "system.text.encodings.web.11.0.0.nupkg.sha512",
+        "system.text.encodings.web.11.0.1.nupkg.sha512",
         "system.text.encodings.web.nuspec",
         "useSharedDesignerContext.txt"
       ]
     },
-    "System.Text.Json/11.0.0": {
-      "sha512": "hyLfq7fRYbq8m3ENGqgEYkqxLeLx2xmNMlf6UG1a7RQo9OsTsfm4Ch/E6O+A5vYQ2ThneLUn1CHF644lmH5QhA==",
+    "System.Text.Json/11.0.1": {
+      "sha512": "kG6MwRvVAzYZyiGYddvC9vqL5FXJva0nGCW69oAsCmWh3zxipvz2QC78o+Z42wH8lSCI4E7vP4Hk9TvhcLmCwA==",
       "type": "package",
-      "path": "system.text.json/11.0.0",
+      "path": "system.text.json/11.0.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1609,7 +1664,7 @@
         "lib/net462/System.Text.Json.xml",
         "lib/netstandard2.0/System.Text.Json.dll",
         "lib/netstandard2.0/System.Text.Json.xml",
-        "system.text.json.11.0.0.nupkg.sha512",
+        "system.text.json.11.0.1.nupkg.sha512",
         "system.text.json.nuspec",
         "useSharedDesignerContext.txt"
       ]
@@ -1630,6 +1685,8 @@
       "ClosedXML >= 0.105.1",
       "DocumentFormat.OpenXml >= 3.5.1",
       "Serilog.AspNetCore >= 11.0.1",
+      "System.Security.Cryptography.Pkcs >= 9.0.21",
+      "System.Text.Json >= 11.0.1",
       "WorldBuilder.Application >= 1.0.0",
       "WorldBuilder.Domain >= 1.0.0"
     ]
@@ -1697,6 +1754,14 @@
             "version": "[3.5.1, )"
           },
           "Serilog.AspNetCore": {
+            "target": "Package",
+            "version": "[11.0.1, )"
+          },
+          "System.Security.Cryptography.Pkcs": {
+            "target": "Package",
+            "version": "[9.0.21, )"
+          },
+          "System.Text.Json": {
             "target": "Package",
             "version": "[11.0.1, )"
           }
@@ -1994,27 +2059,5 @@
         }
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1903",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "Package 'System.Text.Json' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
-      "libraryId": "System.Text.Json",
-      "targetGraphs": [
-        "net10.0"
-      ]
-    },
-    {
-      "code": "NU1903",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "Package 'System.Text.Json' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89",
-      "libraryId": "System.Text.Json",
-      "targetGraphs": [
-        "net10.0"
-      ]
-    }
-  ]
+  }
 }

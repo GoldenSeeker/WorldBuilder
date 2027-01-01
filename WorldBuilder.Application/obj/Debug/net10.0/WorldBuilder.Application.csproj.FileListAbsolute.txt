@@ -1,0 +1,16 @@
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\bin\Debug\net10.0\WorldBuilder.Application.deps.json
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\bin\Debug\net10.0\WorldBuilder.Application.dll
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\bin\Debug\net10.0\WorldBuilder.Application.pdb
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\bin\Debug\net10.0\WorldBuilder.Domain.dll
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\bin\Debug\net10.0\WorldBuilder.Domain.pdb
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\obj\Debug\net10.0\WorldBuilder.Application.csproj.AssemblyReference.cache
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\obj\Debug\net10.0\WorldBuilder.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\obj\Debug\net10.0\WorldBuilder.Application.AssemblyInfoInputs.cache
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\obj\Debug\net10.0\WorldBuilder.Application.AssemblyInfo.cs
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\obj\Debug\net10.0\WorldBuilder.Application.csproj.CoreCompileInputs.cache
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\obj\Debug\net10.0\WorldBuilder.Application.sourcelink.json
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\obj\Debug\net10.0\WorldBui.8CF61B84.Up2Date
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\obj\Debug\net10.0\WorldBuilder.Application.dll
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\obj\Debug\net10.0\refint\WorldBuilder.Application.dll
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\obj\Debug\net10.0\WorldBuilder.Application.pdb
+C:\Users\Adeye\Developer\WorldBuilder\WorldBuilder.Application\obj\Debug\net10.0\ref\WorldBuilder.Application.dll

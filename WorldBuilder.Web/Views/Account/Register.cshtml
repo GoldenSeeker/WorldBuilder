@@ -1,0 +1,32 @@
+@{
+    ViewData["Title"] = "Register";
+}
+<h2>Register</h2>
+
+@if (ViewBag.Errors != null)
+{
+    <ul style="color:red">
+        @foreach (var e in (List<string>)ViewBag.Errors)
+        {
+            <li>@e</li>
+        }
+    </ul>
+}
+
+<form method="post" asp-controller="Account" asp-action="Register">
+    @Html.AntiForgeryToken()
+    <div>
+        <label>Display name</label>
+        <input name="displayName" required />
+    </div>
+    <div>
+        <label>Email</label>
+        <input name="email" type="email" required />
+    </div>
+    <div>
+        <label>Password</label>
+        <input name="password" type="password" required minlength="6" />
+    </div>
+    <button type="submit">Register</button>
+</form>
+<p><a href="/Account/Login">Already have an account? Log in.</a></p>

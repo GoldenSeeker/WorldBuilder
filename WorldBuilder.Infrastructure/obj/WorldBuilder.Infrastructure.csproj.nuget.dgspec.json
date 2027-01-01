@@ -744,6 +744,14 @@
             "Serilog.AspNetCore": {
               "target": "Package",
               "version": "[11.0.1, )"
+            },
+            "System.Security.Cryptography.Pkcs": {
+              "target": "Package",
+              "version": "[9.0.21, )"
+            },
+            "System.Text.Json": {
+              "target": "Package",
+              "version": "[11.0.1, )"
             }
           },
           "imports": [

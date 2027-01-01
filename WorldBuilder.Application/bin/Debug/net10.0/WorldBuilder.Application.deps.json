@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "WorldBuilder.Application/1.0.0": {
+        "dependencies": {
+          "WorldBuilder.Domain": "1.0.0"
+        },
+        "runtime": {
+          "WorldBuilder.Application.dll": {}
+        }
+      },
+      "WorldBuilder.Domain/1.0.0": {
+        "runtime": {
+          "WorldBuilder.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WorldBuilder.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "WorldBuilder.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
